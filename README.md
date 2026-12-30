@@ -22,6 +22,10 @@ to segment customers into categories such as VIP, Loyal, Regular, New, and Lost.
 - Lost
 
 ## Outcome
+
+<img width="592" height="329" alt="image" src="https://github.com/user-attachments/assets/87f8e974-46b0-40a2-bfa4-6377a45eef1b" />
+
+
 Customer segmentation insights to support marketing and retention strategies.
 <img width="520" height="277" alt="Screenshot 2026-05-17 185120" src="https://github.com/user-attachments/assets/c6260dd8-abe0-496e-a62e-a83f6e479553" />
 <img width="606" height="346" alt="Screenshot 2026-05-17 185132" src="https://github.com/user-attachments/assets/05dafe8b-1f9c-4ef8-8b71-0f41445c820b" />
